@@ -1,0 +1,6 @@
+{
+  "name": "RevenueGuard",
+  "description": "Automated revenue leakage and payment reconciliation audit system with exact decimal calculations, multi-module discrepancy detection, SQL analytics, Power BI star-schema exports, and automated audit reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

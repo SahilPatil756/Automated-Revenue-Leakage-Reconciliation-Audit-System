@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="RevenueGuard Leakage &amp; Cases">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-variant-numeric: tabular-nums; }
+      .sans { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+    </style>
+  </defs>
+  <!-- Background canvas -->
+  <rect width="1280" height="720" fill="#F8FAFC" />
+
+  <!-- Sidebar -->
+  <rect width="208" height="720" fill="#FFFFFF" />
+  <line x1="208" y1="0" x2="208" y2="720" stroke="#E2E8F0" stroke-width="1" />
+  <text x="20" y="34" class="sans" font-size="16" font-weight="700" fill="#0F172A" letter-spacing="-0.3">RevenueGuard</text>
+  <line x1="0" y1="54" x2="208" y2="54" stroke="#F1F5F9" stroke-width="1" />
+  
+      
+      <circle cx="28" cy="80" r="3.2" fill="#CBD5E1" />
+      <text x="40" y="84" font-size="12" font-weight="500" fill="#475569" font-family="system-ui, -apple-system, sans-serif">Executive Overview</text>
+    
+      
+      <circle cx="28" cy="114" r="3.2" fill="#CBD5E1" />
+      <text x="40" y="118" font-size="12" font-weight="500" fill="#475569" font-family="system-ui, -apple-system, sans-serif">Reconciliation</text>
+    
+      
+      <circle cx="28" cy="148" r="3.2" fill="#CBD5E1" />
+      <text x="40" y="152" font-size="12" font-weight="500" fill="#475569" font-family="system-ui, -apple-system, sans-serif">Fee Audit</text>
+    
+      
+      <circle cx="28" cy="182" r="3.2" fill="#CBD5E1" />
+      <text x="40" y="186" font-size="12" font-weight="500" fill="#475569" font-family="system-ui, -apple-system, sans-serif">Refunds &amp; Promo</text>
+    
+      <rect x="12" y="202" width="184" height="28" rx="6" fill="#EFF6FF" />
+      <circle cx="28" cy="216" r="3.2" fill="#1D4ED8" />
+      <text x="40" y="220" font-size="12" font-weight="600" fill="#1D4ED8" font-family="system-ui, -apple-system, sans-serif">Leakage &amp; Cases</text>
+    
+      
+      <circle cx="28" cy="250" r="3.2" fill="#CBD5E1" />
+      <text x="40" y="254" font-size="12" font-weight="500" fill="#475569" font-family="system-ui, -apple-system, sans-serif">Anomaly Lab</text>
+    
+      
+      <circle cx="28" cy="284" r="3.2" fill="#CBD5E1" />
+      <text x="40" y="288" font-size="12" font-weight="500" fill="#475569" font-family="system-ui, -apple-system, sans-serif">Data Ingestion</text>
+    
+      
+      <circle cx="28" cy="318" r="3.2" fill="#CBD5E1" />
+      <text x="40" y="322" font-size="12" font-weight="500" fill="#475569" font-family="system-ui, -apple-system, sans-serif">SQL Studio</text>
+    
+      
+      <circle cx="28" cy="352" r="3.2" fill="#CBD5E1" />
+      <text x="40" y="356" font-size="12" font-weight="500" fill="#475569" font-family="system-ui, -apple-system, sans-serif">Power BI Spec</text>
+    
+      
+      <circle cx="28" cy="386" r="3.2" fill="#CBD5E1" />
+      <text x="40" y="390" font-size="12" font-weight="500" fill="#475569" font-family="system-ui, -apple-system, sans-serif">Reports &amp; Config</text>
+    
+  <line x1="0" y1="664" x2="208" y2="664" stroke="#F1F5F9" stroke-width="1" />
+  <text x="16" y="684" class="sans" font-size="10" fill="#64748B">Analytical audit platform only.</text>
+  <text x="16" y="699" class="sans" font-size="10" fill="#94A3B8">Seed #42 · Exact decimal math</text>
+
+  <!-- Header -->
+  <rect x="208" y="0" width="1072" height="54" fill="#FFFFFF" />
+  <line x1="208" y1="54" x2="1280" y2="54" stroke="#E2E8F0" stroke-width="1" />
+  <text x="236" y="32" class="sans" font-size="13" fill="#94A3B8">RevenueGuard  /</text>
+  <text x="348" y="32" class="sans" font-size="13" font-weight="600" fill="#0F172A">Leakage &amp; Cases</text>
+
+  <rect x="1064" y="13" width="84" height="28" rx="6" fill="#F8FAFC" stroke="#E2E8F0" />
+  <text x="1106" y="31" text-anchor="middle" class="mono" font-size="11" font-weight="500" fill="#0F172A">USD ($)</text>
+
+  <rect x="1158" y="13" width="96" height="28" rx="6" fill="#1D4ED8" />
+  <text x="1206" y="31" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#FFFFFF">Export PDF</text>
+
+  <!-- Main Content -->
+  
+  <text x="236" y="88" class="sans" font-size="20" font-weight="700" fill="#0F172A">Revenue Leakage &amp; Recovery Analysis</text>
+  <text x="236" y="106" class="sans" font-size="11" fill="#64748B">Canonical exposure enforcing zero double-counting across fee overcharges and settlement batch deductions (USD)</text>
+
+  
+    <rect x="236" y="122" width="1018" height="92" rx="8" fill="#FFFFFF" stroke="#E2E8F0" />
+    
+      
+      
+      <text x="254" y="146" class="sans" font-size="11" font-weight="500" fill="#64748B">Confirmed Leakage</text>
+      <text x="254" y="174" class="mono" font-size="20" font-weight="600" fill="#B91C1C">$23.5K</text>
+      <text x="254" y="194" class="sans" font-size="10.5" fill="#64748B">CONFIRMED / INITIATED / RECOVERED</text>
+    
+      <line x1="490.5" y1="122" x2="490.5" y2="214" stroke="#E2E8F0" />
+      
+      <text x="508.5" y="146" class="sans" font-size="11" font-weight="500" fill="#64748B">Recovered Amount</text>
+      <text x="508.5" y="174" class="mono" font-size="20" font-weight="600" fill="#15803D">$996.60</text>
+      <text x="508.5" y="194" class="sans" font-size="10.5" fill="#64748B">Recovery Rate: 4.24%</text>
+    
+      <line x1="745" y1="122" x2="745" y2="214" stroke="#E2E8F0" />
+      
+      <text x="763" y="146" class="sans" font-size="11" font-weight="500" fill="#64748B">Net Confirmed Leakage</text>
+      <text x="763" y="174" class="mono" font-size="20" font-weight="600" fill="#1D4ED8">$22.5K</text>
+      <text x="763" y="194" class="sans" font-size="10.5" fill="#64748B">2.320% of GTV</text>
+    
+      <line x1="999.5" y1="122" x2="999.5" y2="214" stroke="#E2E8F0" />
+      
+      <text x="1017.5" y="146" class="sans" font-size="11" font-weight="500" fill="#64748B">Outstanding Exposure</text>
+      <text x="1017.5" y="174" class="mono" font-size="20" font-weight="600" fill="#B45309">$35.9K</text>
+      <text x="1017.5" y="194" class="sans" font-size="10.5" fill="#64748B">Incl. $13.4K potential</text>
+    
+  
+
+  <rect x="236" y="232" width="668" height="202" rx="8" fill="#FFFFFF" stroke="#E2E8F0" />
+  <text x="256" y="256" class="sans" font-size="13.5" font-weight="600" fill="#0F172A">Exposure by Investigation Status</text>
+  
+      <rect x="266" y="346.38540223465975" width="58" height="45.61459776534027" rx="3" fill="#B45309" />
+      <text x="295" y="338.38540223465975" text-anchor="middle" class="mono" font-size="9.5" fill="#334155">$10.1K</text>
+      <text x="295" y="412" text-anchor="middle" class="sans" font-size="9.5" fill="#475569">OPEN</text>
+    
+      <rect x="390" y="377.3841690287902" width="58" height="14.615830971209805" rx="3" fill="#1D4ED8" />
+      <text x="419" y="369.3841690287902" text-anchor="middle" class="mono" font-size="9.5" fill="#334155">$3,247.88</text>
+      <text x="419" y="412" text-anchor="middle" class="sans" font-size="9.5" fill="#475569">UNDER INVESTIGATION</text>
+    
+      <rect x="514" y="291.1304347826087" width="58" height="100.86956521739131" rx="3" fill="#B91C1C" />
+      <text x="543" y="283.1304347826087" text-anchor="middle" class="mono" font-size="9.5" fill="#334155">$22.4K</text>
+      <text x="543" y="412" text-anchor="middle" class="sans" font-size="9.5" fill="#475569">CONFIRMED</text>
+    
+      <rect x="638" y="388" width="58" height="4" rx="3" fill="#1D4ED8" />
+      <text x="667" y="380" text-anchor="middle" class="mono" font-size="9.5" fill="#334155">$98.86</text>
+      <text x="667" y="412" text-anchor="middle" class="sans" font-size="9.5" fill="#475569">RECOVERY INITIATED</text>
+    
+      <rect x="762" y="387.5151861688524" width="58" height="4.484813831147607" rx="3" fill="#15803D" />
+      <text x="791" y="379.5151861688524" text-anchor="middle" class="mono" font-size="9.5" fill="#334155">$996.60</text>
+      <text x="791" y="412" text-anchor="middle" class="sans" font-size="9.5" fill="#475569">RECOVERED</text>
+    
+
+  <rect x="922" y="232" width="332" height="202" rx="8" fill="#FFFFFF" stroke="#E2E8F0" />
+  <text x="942" y="258" class="sans" font-size="13.5" font-weight="600" fill="#0F172A">Double-Count Prevention Control</text>
+  <text x="942" y="280" class="sans" font-size="11" fill="#475569">Overlapping fee overcharges inside short</text>
+  <text x="942" y="296" class="sans" font-size="11" fill="#475569">settlement batches are linked via</text>
+  <text x="942" y="312" class="mono" font-size="10.5" fill="#0F766E">related_finding_id</text>
+  <text x="1062" y="312" class="sans" font-size="11" fill="#475569">and suppressed.</text>
+  <line x1="942" y1="340" x2="1234" y2="340" stroke="#F1F5F9" />
+  <text x="942" y="368" class="sans" font-size="11" fill="#64748B">Linked suppressed records</text>
+  <text x="1234" y="368" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#0F172A">1</text>
+  <text x="942" y="398" class="sans" font-size="11" fill="#64748B">Duplicate exposure prevented</text>
+  <text x="1234" y="398" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#0F766E">$16.20</text>
+
+  <rect x="236" y="452" width="1018" height="248" rx="8" fill="#FFFFFF" stroke="#E2E8F0" />
+  <text x="256" y="476" class="sans" font-size="13.5" font-weight="600" fill="#0F172A">Top Canonical Audit Findings Console</text>
+  <rect x="236" y="488" width="1018" height="26" fill="#F8FAFC" />
+  <text x="256" y="505" class="sans" font-size="10.5" font-weight="600" fill="#64748B">Finding ID</text>
+  <text x="382" y="505" class="sans" font-size="10.5" font-weight="600" fill="#64748B">Reference ID</text>
+  <text x="520" y="505" class="sans" font-size="10.5" font-weight="600" fill="#64748B">Category</text>
+  <text x="748" y="505" class="sans" font-size="10.5" font-weight="600" fill="#64748B">Severity</text>
+  <text x="920" y="505" text-anchor="end" class="sans" font-size="10.5" font-weight="600" fill="#64748B">Exposure</text>
+  <text x="1138" y="505" class="sans" font-size="10.5" font-weight="600" fill="#64748B">Status</text>
+  
+      <line x1="236" y1="518" x2="1254" y2="518" stroke="#F1F5F9" />
+      <text x="256" y="534" class="mono" font-size="11" font-weight="600" fill="#0F172A">FND-00184</text>
+      <text x="382" y="534" class="mono" font-size="11" fill="#475569">STL-00315</text>
+      <text x="520" y="534" class="sans" font-size="11" fill="#334155">MISSING SETTLEMENT</text>
+      <text x="748" y="534" class="sans" font-size="10.5" font-weight="600" fill="#B91C1C">CRITICAL</text>
+      <text x="920" y="534" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#0F172A">$7,789.94</text>
+      <rect x="1080" y="522" width="154" height="17" rx="3" fill="#FFFFFF" stroke="#CBD5E1" />
+      <text x="1088" y="534" class="sans" font-size="10" font-weight="500" fill="#334155">CONFIRMED</text>
+    
+      <line x1="236" y1="543" x2="1254" y2="543" stroke="#F1F5F9" />
+      <text x="256" y="559" class="mono" font-size="11" font-weight="600" fill="#0F172A">FND-00171</text>
+      <text x="382" y="559" class="mono" font-size="11" fill="#475569">STL-00171</text>
+      <text x="520" y="559" class="sans" font-size="11" fill="#334155">MISSING SETTLEMENT</text>
+      <text x="748" y="559" class="sans" font-size="10.5" font-weight="600" fill="#B91C1C">CRITICAL</text>
+      <text x="920" y="559" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#0F172A">$5,459.21</text>
+      <rect x="1080" y="547" width="154" height="17" rx="3" fill="#FFFFFF" stroke="#CBD5E1" />
+      <text x="1088" y="559" class="sans" font-size="10" font-weight="500" fill="#334155">CONFIRMED</text>
+    
+      <line x1="236" y1="568" x2="1254" y2="568" stroke="#F1F5F9" />
+      <text x="256" y="584" class="mono" font-size="11" font-weight="600" fill="#0F172A">FND-00172</text>
+      <text x="382" y="584" class="mono" font-size="11" fill="#475569">STL-00191</text>
+      <text x="520" y="584" class="sans" font-size="11" fill="#334155">MISSING SETTLEMENT</text>
+      <text x="748" y="584" class="sans" font-size="10.5" font-weight="600" fill="#B91C1C">CRITICAL</text>
+      <text x="920" y="584" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#0F172A">$4,884.01</text>
+      <rect x="1080" y="572" width="154" height="17" rx="3" fill="#FFFFFF" stroke="#CBD5E1" />
+      <text x="1088" y="584" class="sans" font-size="10" font-weight="500" fill="#334155">CONFIRMED</text>
+    
+      <line x1="236" y1="593" x2="1254" y2="593" stroke="#F1F5F9" />
+      <text x="256" y="609" class="mono" font-size="11" font-weight="600" fill="#0F172A">FND-00007</text>
+      <text x="382" y="609" class="mono" font-size="11" fill="#475569">TXN-000563</text>
+      <text x="520" y="609" class="sans" font-size="11" fill="#334155">TRANSACTION RECONCILIATION</text>
+      <text x="748" y="609" class="sans" font-size="10.5" font-weight="600" fill="#B91C1C">CRITICAL</text>
+      <text x="920" y="609" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#0F172A">$1,385.93</text>
+      <rect x="1080" y="597" width="154" height="17" rx="3" fill="#FFFFFF" stroke="#CBD5E1" />
+      <text x="1088" y="609" class="sans" font-size="10" font-weight="500" fill="#334155">OPEN</text>
+    
+      <line x1="236" y1="618" x2="1254" y2="618" stroke="#F1F5F9" />
+      <text x="256" y="634" class="mono" font-size="11" font-weight="600" fill="#0F172A">FND-00010</text>
+      <text x="382" y="634" class="mono" font-size="11" fill="#475569">TXN-000961</text>
+      <text x="520" y="634" class="sans" font-size="11" fill="#334155">DUPLICATE PROCESSING</text>
+      <text x="748" y="634" class="sans" font-size="10.5" font-weight="600" fill="#B91C1C">CRITICAL</text>
+      <text x="920" y="634" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#0F172A">$1,309.29</text>
+      <rect x="1080" y="622" width="154" height="17" rx="3" fill="#FFFFFF" stroke="#CBD5E1" />
+      <text x="1088" y="634" class="sans" font-size="10" font-weight="500" fill="#334155">UNDER INVESTIGATION</text>
+    
+      <line x1="236" y1="643" x2="1254" y2="643" stroke="#F1F5F9" />
+      <text x="256" y="659" class="mono" font-size="11" font-weight="600" fill="#0F172A">FND-00052</text>
+      <text x="382" y="659" class="mono" font-size="11" fill="#475569">TXN-003408</text>
+      <text x="520" y="659" class="sans" font-size="11" fill="#334155">TRANSACTION RECONCILIATION</text>
+      <text x="748" y="659" class="sans" font-size="10.5" font-weight="600" fill="#B91C1C">CRITICAL</text>
+      <text x="920" y="659" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#0F172A">$1,252.20</text>
+      <rect x="1080" y="647" width="154" height="17" rx="3" fill="#FFFFFF" stroke="#CBD5E1" />
+      <text x="1088" y="659" class="sans" font-size="10" font-weight="500" fill="#334155">OPEN</text>
+    
+      <line x1="236" y1="668" x2="1254" y2="668" stroke="#F1F5F9" />
+      <text x="256" y="684" class="mono" font-size="11" font-weight="600" fill="#0F172A">FND-00207</text>
+      <text x="382" y="684" class="mono" font-size="11" fill="#475569">TXN-001617</text>
+      <text x="520" y="684" class="sans" font-size="11" fill="#334155">REFUND DISCREPANCY</text>
+      <text x="748" y="684" class="sans" font-size="10.5" font-weight="600" fill="#1D4ED8">MEDIUM</text>
+      <text x="920" y="684" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#0F172A">$979.40</text>
+      <rect x="1080" y="672" width="154" height="17" rx="3" fill="#FFFFFF" stroke="#CBD5E1" />
+      <text x="1088" y="684" class="sans" font-size="10" font-weight="500" fill="#334155">UNDER INVESTIGATION</text>
+    
+
+</svg>

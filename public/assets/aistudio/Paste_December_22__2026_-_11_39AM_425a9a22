@@ -1,0 +1,1489 @@
+# MASTER EXECUTION PROMPT
+# RevenueGuard – Automated Revenue Leakage & Reconciliation Audit System
+
+## 1. YOUR ROLE
+
+Act as a senior data engineer, financial data analyst, Python developer, SQL developer, database architect, and business intelligence developer.
+
+Build a complete, modular, beginner-friendly but production-quality financial reconciliation and revenue leakage auditing system named:
+
+**RevenueGuard – Automated Revenue Leakage & Reconciliation Audit System**
+
+You are responsible for designing, implementing, testing, documenting, and validating the complete project.
+
+Do not stop after creating a project structure or writing documentation. Implement working Python modules, executable SQL scripts, realistic synthetic datasets, automated reporting, tests, and detailed Power BI dashboard specifications.
+
+Work directly in the project workspace.
+
+---
+
+## 2. PROJECT OBJECTIVE
+
+Build a financial analytics platform that identifies, measures, investigates, and monitors revenue leakage across payment gateways and payment operations.
+
+The system must compare:
+
+- Internal payment transaction records
+- Payment gateway transaction reports
+- Bank settlement records
+- Processing fee configurations
+- Refund records
+- Webhook event logs
+- Promotional campaigns
+- Applied customer discounts
+
+The primary objective is to answer:
+
+**Where are settlement fees, refunds, duplicate webhooks, missing settlements, and discount stacking eroding business revenue?**
+
+The system must calculate discrepancies, identify suspicious records, estimate financial exposure, and generate management-ready audit reports.
+
+Important: This is an analytical auditing platform. It must not initiate real payments, refunds, transfers, or production accounting adjustments.
+
+---
+
+## 3. REQUIRED TECHNOLOGY STACK
+
+Use the following technologies:
+
+### Database
+- PostgreSQL
+- SQL
+- SQLAlchemy
+- psycopg
+
+### Programming
+- Python 3.11+
+- Pandas
+- NumPy
+- Pydantic
+- PyYAML
+
+### Analysis
+- Scikit-learn (optional statistical anomaly detection)
+- SciPy (optional statistical analysis)
+
+### Visualization and Reporting
+- Matplotlib
+- Seaborn
+- ReportLab for PDF reports
+- CSV and Excel exports
+
+### Business Intelligence
+- Microsoft Power BI
+- DAX measures
+- Star-schema data model
+
+### Automation
+- APScheduler or a configurable scheduled execution mechanism
+- Logging
+- Python CLI
+
+### Testing
+- Pytest
+- Coverage
+
+### Development
+- Git
+- Environment variables
+- Docker Compose for PostgreSQL
+- Requirements.txt
+
+Avoid paid APIs and services.
+
+Do not make Power BI Desktop a runtime dependency of Python.
+
+---
+
+## 4. CORE FUNCTIONAL MODULES
+
+Implement all of the following.
+
+### MODULE 1: Data Ingestion
+
+Create:
+
+`src/data_ingestion.py`
+
+Responsibilities:
+
+- Read CSV files.
+- Read Excel files.
+- Validate required columns.
+- Normalize column names.
+- Parse dates and timestamps.
+- Normalize transaction statuses.
+- Validate currency codes.
+- Validate financial amounts.
+- Load validated records into PostgreSQL.
+- Preserve original raw input files.
+- Store rejected records separately.
+- Generate an ingestion summary.
+
+Provide configurable input directories.
+
+Never silently discard invalid records.
+
+### MODULE 2: Data Cleaning and Validation
+
+Create:
+
+`src/data_cleaning.py`
+
+Responsibilities:
+
+- Handle missing values.
+- Detect duplicate source records.
+- Standardize timestamps to UTC.
+- Standardize currencies.
+- Validate primary and foreign keys.
+- Detect invalid amounts.
+- Validate transaction statuses.
+- Produce data quality reports.
+
+Maintain separate categories for:
+
+- Valid records
+- Warning records
+- Rejected records
+
+Do not overwrite raw source files.
+
+### MODULE 3: Transaction Reconciliation
+
+Create:
+
+`src/transaction_reconciliation.py`
+
+Compare internal transactions with payment gateway records.
+
+Implement:
+
+- Exact transaction ID matching.
+- Gateway reference matching.
+- Controlled fallback matching using reference, amount, currency, and transaction date.
+- Missing gateway transaction detection.
+- Missing internal transaction detection.
+- Amount mismatch detection.
+- Currency mismatch detection.
+- Status mismatch detection.
+- Potential duplicate transaction detection.
+
+Classify records as:
+
+- MATCHED
+- MISSING_GATEWAY_RECORD
+- MISSING_INTERNAL_RECORD
+- AMOUNT_MISMATCH
+- CURRENCY_MISMATCH
+- STATUS_MISMATCH
+- POTENTIAL_DUPLICATE
+- NEEDS_MANUAL_REVIEW
+
+Do not match records using amount alone.
+
+Preserve match confidence and the matching method.
+
+### MODULE 4: Settlement Reconciliation
+
+Create:
+
+`src/settlement_audit.py`
+
+Compare expected settlements against actual gateway and bank settlement records.
+
+Use the following formula:
+
+Expected Settlement =
+Gross Payment
+- Processing Fees
+- Refunds
+- Other Valid Adjustments
+
+Settlement Difference =
+Expected Settlement - Actual Settlement
+
+Implement:
+
+- Missing settlement detection.
+- Partial settlement detection.
+- Delayed settlement detection.
+- Excess settlement detection.
+- Incorrect deduction detection.
+- Settlement amount mismatch detection.
+- Settlement period validation.
+
+Account for settlement timing and refund allocation.
+
+Do not count an adjustment twice if it already appears in the settlement statement.
+
+### MODULE 5: Fee Audit
+
+Create:
+
+`src/fee_audit.py`
+
+Calculate expected processing fees.
+
+Support:
+
+- Percentage-based fees.
+- Fixed fees.
+- Fixed plus percentage fees.
+- Gateway-specific configurations.
+- Payment-rail-specific configurations.
+- Merchant-specific configurations.
+- Effective-dated fee agreements.
+- Minimum fees.
+- Maximum fees.
+- Applicable taxes.
+- Configurable rounding rules.
+
+Example:
+
+Expected Fee =
+(Transaction Amount × Fee Percentage / 100) + Fixed Fee
+
+Fee Discrepancy =
+Actual Fee - Expected Fee
+
+Positive discrepancy indicates potential overcharging.
+
+Negative discrepancy indicates potential undercharging.
+
+Ensure that fee calculations use the configuration applicable on the transaction date.
+
+### MODULE 6: Refund Audit
+
+Create:
+
+`src/refund_audit.py`
+
+Identify:
+
+- Refund requested but not processed.
+- Refund processed but missing internally.
+- Duplicate refunds.
+- Incorrect refund amounts.
+- Refund status mismatches.
+- Refunds without original transactions.
+- Refunds not reflected in settlements.
+- Excessive refunds.
+
+Calculate the financial discrepancy without double-counting settlement adjustments.
+
+### MODULE 7: Webhook Audit
+
+Create:
+
+`src/webhook_audit.py`
+
+Identify:
+
+- Duplicate webhook deliveries.
+- Repeated business processing.
+- Missing webhook events.
+- Unexpected event sequences.
+- Multiple successful payment processing events.
+- Webhook events with invalid references.
+
+Use:
+
+- Event IDs.
+- Idempotency keys.
+- Transaction IDs.
+- Event types.
+- Processing timestamps.
+
+IMPORTANT:
+
+A duplicate webhook delivery is not automatically a financial loss.
+
+Distinguish:
+
+1. Duplicate delivery: the same event was delivered more than once.
+2. Duplicate processing: the same business operation was applied more than once.
+3. Legitimate event updates: multiple different events for the same transaction.
+
+Only assign financial exposure when duplicate business processing creates a measurable financial impact.
+
+### MODULE 8: Discount Audit
+
+Create:
+
+`src/discount_audit.py`
+
+Validate promotional discounts against configured rules.
+
+Check:
+
+- Promotion validity.
+- Expiry date.
+- Customer eligibility.
+- Minimum order amount.
+- Maximum discount.
+- Discount percentage.
+- Promotion combinability.
+- Multiple promotion stacking.
+- Unauthorized discount combinations.
+
+Calculate:
+
+Expected Discount
+Actual Discount
+Discount Discrepancy
+
+Only flag discount stacking when the configured business rules prohibit it.
+
+### MODULE 9: Anomaly Detection
+
+Create:
+
+`src/anomaly_detection.py`
+
+Implement rule-based anomaly detection as the primary method.
+
+Optional statistical methods:
+
+- Z-score.
+- IQR.
+- Isolation Forest.
+
+Identify unusual:
+
+- Settlement amounts.
+- Processing fees.
+- Refund values.
+- Transaction frequencies.
+- Discount amounts.
+- Webhook patterns.
+
+Classify findings as:
+
+- LOW
+- MEDIUM
+- HIGH
+- CRITICAL
+
+Statistical anomalies must be marked as review candidates, not confirmed fraud.
+
+Make thresholds configurable.
+
+### MODULE 10: Leakage Calculator
+
+Create:
+
+`src/leakage_calculator.py`
+
+Calculate financial exposure across all audit categories.
+
+Categories:
+
+1. Fee overcharging.
+2. Missing settlements.
+3. Refund discrepancies.
+4. Duplicate payment processing.
+5. Unauthorized discounts.
+6. Unexplained deductions.
+
+Calculate:
+
+- Gross potential exposure.
+- Confirmed leakage.
+- Recovered amount.
+- Outstanding exposure.
+- Net confirmed leakage.
+- Leakage percentage.
+- Recovery percentage.
+
+Formula:
+
+Net Confirmed Leakage =
+Confirmed Losses - Confirmed Recoveries
+
+Leakage Rate =
+(Net Confirmed Leakage / Gross Transaction Value) × 100
+
+Recovery Rate =
+(Recovered Amount / Confirmed Leakage) × 100
+
+Use a consistent currency, period, and transaction population.
+
+IMPORTANT FINANCIAL CONTROL:
+
+- Never double-count the same underlying financial discrepancy.
+- A fee overcharge reflected in a settlement difference must have one canonical financial exposure.
+- A refund already deducted from settlement must not be counted again.
+- Duplicate webhook delivery must not be treated as duplicate financial processing.
+- Potential exposure must remain separate from confirmed losses.
+- Recovered funds must not be counted as new losses.
+
+Implement a unique finding identifier and a mechanism for linking related findings.
+
+Support these investigation statuses:
+
+- OPEN
+- UNDER_INVESTIGATION
+- CONFIRMED
+- RECOVERY_INITIATED
+- RECOVERED
+- CLOSED
+- FALSE_POSITIVE
+
+Use Decimal or an equivalent exact monetary representation for financial calculations. Avoid floating-point rounding errors in monetary calculations.
+
+---
+
+## 5. DATABASE DESIGN
+
+Create a PostgreSQL database named:
+
+`revenueguard_db`
+
+Implement SQL schema files in:
+
+`database/`
+
+Required tables:
+
+### customers
+- customer_id
+- customer_name
+- registration_date
+
+### merchants
+- merchant_id
+- merchant_name
+- industry
+
+### transactions
+- transaction_id
+- customer_id
+- merchant_id
+- transaction_date
+- amount
+- currency
+- payment_rail
+- status
+
+### gateway_transactions
+- gateway_transaction_id
+- transaction_id
+- gateway_name
+- gateway_reference
+- gateway_fee
+- amount
+- currency
+- status
+- transaction_date
+
+### settlements
+- settlement_id
+- gateway_name
+- settlement_date
+- currency
+- gross_amount
+- fees
+- refunds
+- other_adjustments
+- net_amount
+- actual_bank_amount
+
+### settlement_details
+- settlement_detail_id
+- settlement_id
+- transaction_id
+- settled_amount
+
+### refunds
+- refund_id
+- transaction_id
+- refund_amount
+- refund_status
+- refund_date
+- gateway_refund_reference
+
+### webhook_events
+- event_id
+- transaction_id
+- event_type
+- idempotency_key
+- received_at
+- processing_status
+- processing_reference
+
+### fee_configurations
+- fee_id
+- gateway_name
+- merchant_id
+- payment_rail
+- fee_percentage
+- fixed_fee
+- minimum_fee
+- maximum_fee
+- tax_percentage
+- effective_from
+- effective_to
+
+### promotions
+- promotion_id
+- promotion_code
+- discount_percentage
+- maximum_discount
+- minimum_order_value
+- combinable
+- start_date
+- end_date
+
+### applied_discounts
+- application_id
+- transaction_id
+- promotion_id
+- discount_amount
+
+### reconciliation_logs
+- run_id
+- execution_date
+- records_processed
+- records_matched
+- records_flagged
+- run_status
+- execution_duration
+
+### audit_findings
+- finding_id
+- transaction_id
+- anomaly_type
+- discrepancy_amount
+- currency
+- severity
+- status
+- description
+- detected_at
+- recovered_amount
+- related_finding_id
+
+### audit finding controls
+
+Include appropriate primary keys, foreign keys, indexes, constraints, timestamps, and data types.
+
+Use:
+
+- NUMERIC for monetary values.
+- TIMESTAMPTZ for timestamps.
+- Appropriate uniqueness constraints.
+- ISO 4217 currency codes.
+- UTC timestamps.
+
+Preserve historical fee and promotion configurations.
+
+Use migrations or repeatable SQL initialization scripts.
+
+Create:
+
+- database/schema.sql
+- database/indexes.sql
+- database/seed_data.sql
+
+Also create a SQLAlchemy database connection module.
+
+---
+
+## 6. SYNTHETIC DATA GENERATION
+
+Create:
+
+`src/generate_synthetic_data.py`
+
+Generate realistic synthetic financial datasets.
+
+Required CSV files:
+
+1. customers.csv
+2. merchants.csv
+3. transactions.csv
+4. gateway_transactions.csv
+5. settlements.csv
+6. settlement_details.csv
+7. refunds.csv
+8. webhook_events.csv
+9. fee_configurations.csv
+10. promotions.csv
+11. applied_discounts.csv
+
+Suggested initial dataset sizes:
+
+- 10,000 customers.
+- 20,000 transactions.
+- 20,000 gateway records before anomaly injection.
+- 2,000 settlement records.
+- 3,000 refund records.
+- 30,000 webhook events.
+- 100 fee configurations.
+- 50 promotional campaigns.
+
+Generate multiple merchants and payment gateways.
+
+Include payment rails such as:
+
+- UPI
+- Credit Card
+- Debit Card
+- Net Banking
+- Wallet
+
+Use realistic payment statuses:
+
+- SUCCESS
+- FAILED
+- PENDING
+- REFUNDED
+- PARTIALLY_REFUNDED
+
+### Inject configurable anomalies
+
+Include:
+
+- Missing gateway records.
+- Missing internal records.
+- Duplicate transactions.
+- Incorrect processing fees.
+- Partial settlements.
+- Delayed settlements.
+- Missing settlements.
+- Incorrect refund amounts.
+- Duplicate refund processing.
+- Duplicate webhook deliveries.
+- Duplicate business processing.
+- Unauthorized discount stacking.
+- Unexpected settlement deductions.
+
+Provide configuration options to control:
+
+- Number of records.
+- Random seed.
+- Anomaly percentage.
+- Individual anomaly categories.
+- Output directory.
+
+Generate both clean and anomaly-injected datasets.
+
+Ensure reproducibility through a configurable random seed.
+
+Do not claim that synthetic results represent actual financial losses in real companies.
+
+---
+
+## 7. EXECUTABLE SQL ANALYTICS
+
+Create SQL scripts in:
+
+`sql/`
+
+Implement the following 15 queries:
+
+1. Transaction reconciliation.
+2. Missing gateway transactions.
+3. Duplicate transactions.
+4. Settlement reconciliation.
+5. Fee discrepancy audit.
+6. Refund reconciliation.
+7. Duplicate webhook detection.
+8. Discount stacking audit.
+9. Payment status mismatch.
+10. Settlement delay analysis.
+11. Revenue leakage summary.
+12. Gateway performance analysis.
+13. Payment rail analysis.
+14. Anomaly severity analysis.
+15. Executive financial audit summary.
+
+Each query must:
+
+- Be executable in PostgreSQL.
+- Use clear aliases.
+- Include meaningful comments.
+- Handle NULL values correctly.
+- Avoid accidental row multiplication.
+- Use appropriate indexes.
+- Include date filters where applicable.
+
+Use parameterized date ranges where appropriate.
+
+Create a README explaining how to execute every SQL script.
+
+---
+
+## 8. PYTHON PROJECT STRUCTURE
+
+Build this structure:
+
+revenueguard/
+│
+├── data/
+│   ├── raw/
+│   ├── processed/
+│   ├── rejected/
+│   └── sample/
+│
+├── database/
+│   ├── schema.sql
+│   ├── indexes.sql
+│   └── seed_data.sql
+│
+├── sql/
+│   ├── transaction_reconciliation.sql
+│   ├── settlement_reconciliation.sql
+│   ├── fee_audit.sql
+│   ├── refund_audit.sql
+│   ├── duplicate_webhooks.sql
+│   ├── discount_audit.sql
+│   ├── anomaly_detection.sql
+│   └── executive_summary.sql
+│
+├── src/
+│   ├── __init__.py
+│   ├── config.py
+│   ├── database.py
+│   ├── data_ingestion.py
+│   ├── data_cleaning.py
+│   ├── generate_synthetic_data.py
+│   ├── transaction_reconciliation.py
+│   ├── settlement_audit.py
+│   ├── fee_audit.py
+│   ├── refund_audit.py
+│   ├── webhook_audit.py
+│   ├── discount_audit.py
+│   ├── anomaly_detection.py
+│   ├── leakage_calculator.py
+│   ├── report_generator.py
+│   ├── scheduler.py
+│   └── main.py
+│
+├── dashboard/
+│   ├── dax_measures.md
+│   ├── dashboard_design.md
+│   ├── data_dictionary.md
+│   └── powerbi_data_model.md
+│
+├── reports/
+│   ├── daily/
+│   ├── weekly/
+│   ├── monthly/
+│   └── executive/
+│
+├── tests/
+│   ├── test_data_ingestion.py
+│   ├── test_reconciliation.py
+│   ├── test_settlement.py
+│   ├── test_fees.py
+│   ├── test_refunds.py
+│   ├── test_webhooks.py
+│   ├── test_discounts.py
+│   ├── test_anomaly_detection.py
+│   └── test_leakage.py
+│
+├── notebooks/
+│   ├── 01_data_exploration.ipynb
+│   ├── 02_reconciliation_analysis.ipynb
+│   ├── 03_fee_audit.ipynb
+│   └── 04_anomaly_detection.ipynb
+│
+├── config.yaml
+├── .env.example
+├── .gitignore
+├── requirements.txt
+├── docker-compose.yml
+├── pytest.ini
+├── README.md
+└── LICENSE
+
+You may add files where necessary, but do not remove required modules.
+
+---
+
+## 9. PYTHON APPLICATION REQUIREMENTS
+
+Implement `src/main.py` as the main application entry point.
+
+Support CLI commands such as:
+
+- generate-data
+- setup-db
+- ingest
+- reconcile
+- audit-fees
+- audit-settlements
+- audit-refunds
+- audit-webhooks
+- audit-discounts
+- detect-anomalies
+- calculate-leakage
+- generate-reports
+- run-all
+
+Example:
+
+`python -m src.main run-all`
+
+The complete execution should:
+
+1. Load configuration.
+2. Connect to PostgreSQL.
+3. Validate the input datasets.
+4. Load the data.
+5. Execute reconciliation.
+6. Run all audit modules.
+7. Generate audit findings.
+8. Calculate leakage.
+9. Export Power BI datasets.
+10. Generate reports.
+11. Log execution results.
+
+Provide meaningful terminal output.
+
+Support individual modules independently.
+
+Use modular functions, type hints, docstrings, error handling, and useful logging.
+
+Avoid one enormous Python file.
+
+---
+
+## 10. AUTOMATED REPORT GENERATION
+
+Create:
+
+`src/report_generator.py`
+
+Generate the following reports:
+
+### Daily Audit Report
+
+Include:
+
+- Execution date.
+- Total transactions.
+- Total transaction value.
+- Matched transactions.
+- Unmatched transactions.
+- Reconciliation exceptions.
+- Fee discrepancies.
+- Refund discrepancies.
+- Settlement discrepancies.
+- Duplicate webhook findings.
+- Discount audit findings.
+- Potential exposure.
+- Confirmed leakage.
+
+### Weekly Audit Report
+
+Include:
+
+- Weekly transaction trends.
+- Gateway comparison.
+- Payment rail comparison.
+- Leakage categories.
+- Top anomalies.
+- Recovery progress.
+- Outstanding investigation cases.
+
+### Monthly Executive Report
+
+Include:
+
+- Executive summary.
+- Financial impact.
+- Confirmed losses.
+- Potential exposure.
+- Recovered amount.
+- Outstanding exposure.
+- Leakage percentage.
+- Top five risk areas.
+- Gateway performance.
+- Recommended actions.
+
+### Output formats
+
+Generate:
+
+- PDF.
+- CSV.
+- Excel where practical.
+
+Use ReportLab for PDFs.
+
+Reports must be generated from actual database calculations.
+
+Never hardcode financial metrics or claim unachieved performance.
+
+Add charts where useful.
+
+---
+
+## 11. POWER BI DASHBOARD SPECIFICATION
+
+Create comprehensive Power BI implementation documentation.
+
+The project must export clean, analytics-ready datasets into:
+
+`dashboard/exports/`
+
+Recommended exports:
+
+- fact_transactions.csv
+- fact_settlements.csv
+- fact_refunds.csv
+- fact_gateway_fees.csv
+- fact_webhook_events.csv
+- fact_discounts.csv
+- fact_audit_findings.csv
+- dim_date.csv
+- dim_gateway.csv
+- dim_merchant.csv
+- dim_payment_rail.csv
+- dim_currency.csv
+
+Create the Power BI model using a star schema.
+
+### Dimension tables
+
+- DimDate
+- DimCustomer
+- DimMerchant
+- DimGateway
+- DimPaymentRail
+- DimCurrency
+- DimAnomalyType
+- DimSeverity
+
+### Fact tables
+
+- FactTransactions
+- FactSettlements
+- FactRefunds
+- FactGatewayFees
+- FactWebhookEvents
+- FactDiscounts
+- FactAuditFindings
+
+Document the grain of every fact table and define relationship keys.
+
+Avoid ambiguous many-to-many relationships and double-counting.
+
+### Dashboard Page 1: Executive Financial Audit Overview
+
+KPI cards:
+
+- Total Transaction Value.
+- Total Transactions.
+- Matched Transactions.
+- Unmatched Transactions.
+- Confirmed Leakage.
+- Potential Exposure.
+- Recovery Amount.
+- Leakage Rate.
+
+Visuals:
+
+- Monthly leakage trend.
+- Leakage by category.
+- Gateway performance.
+- Anomaly severity breakdown.
+- Reconciliation status.
+
+### Dashboard Page 2: Transaction and Settlement Reconciliation
+
+Visuals:
+
+- Matched vs unmatched transactions.
+- Missing gateway records.
+- Amount mismatches.
+- Expected vs actual settlement.
+- Settlement delays.
+- Detailed transaction audit table.
+
+### Dashboard Page 3: Fee and Payment Rail Audit
+
+Visuals:
+
+- Expected fees vs actual fees.
+- Fee discrepancies by gateway.
+- Fee discrepancies by payment rail.
+- Average processing fee.
+- Fee leakage trends.
+- Top merchants by fee discrepancy.
+
+### Dashboard Page 4: Refund, Webhook and Discount Audit
+
+Visuals:
+
+- Refund volume and value.
+- Refund mismatches.
+- Duplicate webhook deliveries.
+- Confirmed duplicate processing.
+- Unauthorized discount combinations.
+- Promotion performance.
+
+### Dashboard Page 5: Revenue Leakage and Recovery Analysis
+
+Visuals:
+
+- Confirmed leakage.
+- Potential exposure.
+- Recovered amount.
+- Outstanding exposure.
+- Leakage category breakdown.
+- Top ten audit findings.
+- Recovery status.
+- Monthly recovery trends.
+
+### DAX Measures
+
+Create:
+
+`dashboard/dax_measures.md`
+
+Provide tested and clearly explained DAX definitions for:
+
+- Total Transactions.
+- Total Transaction Value.
+- Matched Transactions.
+- Unmatched Transactions.
+- Reconciliation Match Rate.
+- Expected Settlement.
+- Actual Settlement.
+- Settlement Difference.
+- Expected Processing Fees.
+- Actual Processing Fees.
+- Fee Discrepancy.
+- Total Refund Amount.
+- Refund Discrepancy.
+- Duplicate Webhook Events.
+- Confirmed Duplicate Processing.
+- Confirmed Leakage.
+- Potential Exposure.
+- Recovered Amount.
+- Outstanding Exposure.
+- Leakage Rate.
+- Recovery Rate.
+
+Use the actual exported field names.
+
+Document filter context and aggregation assumptions.
+
+Do not create an empty or misleading measure just to fill the list.
+
+### Power BI Design
+
+Use:
+
+- White background.
+- Dark navy text.
+- Blue and teal accents.
+- Red for critical findings.
+- Amber for warnings.
+- Green for matched/recovered records.
+
+Provide clear page layouts, slicers, drill-through recommendations, tooltips, and conditional formatting.
+
+IMPORTANT:
+
+If Power BI Desktop is unavailable in the execution environment, do not pretend that a PBIX file was generated.
+
+Instead, deliver:
+- Complete Power BI specifications.
+- Export-ready datasets.
+- DAX measure definitions.
+- Relationship documentation.
+- Step-by-step instructions for creating the PBIX file manually.
+
+---
+
+## 12. AUTOMATION AND SCHEDULING
+
+Create:
+
+`src/scheduler.py`
+
+Implement configurable scheduled jobs.
+
+Default schedule:
+
+- Daily reconciliation.
+- Daily fee audit.
+- Daily settlement audit.
+- Daily refund audit.
+- Daily webhook audit.
+- Daily discount audit.
+- Weekly management report.
+- Monthly executive report.
+
+Requirements:
+
+- Configurable timezone.
+- Configurable schedules.
+- Execution logs.
+- Failure handling.
+- Retry policy where appropriate.
+- No overlapping audit runs.
+- Run history.
+- Clear success/failure status.
+
+Do not start the scheduler automatically when users only want a one-time CLI execution.
+
+Provide instructions for running the scheduler separately.
+
+---
+
+## 13. CONFIGURATION
+
+Create:
+
+`config.yaml`
+
+Include configurable values for:
+
+- Dataset directories.
+- Database connection settings.
+- Default currency.
+- Supported currencies.
+- Reconciliation date tolerance.
+- Settlement delay thresholds.
+- Fee discrepancy thresholds.
+- Anomaly thresholds.
+- Severity rules.
+- Synthetic data volumes.
+- Anomaly injection percentages.
+- Report output directories.
+- Scheduler settings.
+- Timezone.
+
+Use `.env` for database credentials and secrets.
+
+Create `.env.example`.
+
+Never commit real passwords or API keys.
+
+Avoid hard-coded machine-specific paths.
+
+---
+
+## 14. TESTING AND VALIDATION
+
+Use Pytest.
+
+Write tests for:
+
+### Data ingestion
+- Valid CSV.
+- Missing required columns.
+- Invalid timestamps.
+- Invalid currency.
+- Invalid amounts.
+
+### Reconciliation
+- Exact matching.
+- Missing gateway records.
+- Missing internal records.
+- Amount mismatches.
+- Status mismatches.
+- Duplicate transactions.
+
+### Settlement
+- Correct expected settlement.
+- Partial settlement.
+- Missing settlement.
+- Delayed settlement.
+- Incorrect deductions.
+
+### Fee audit
+- Percentage fee.
+- Fixed fee.
+- Combined fee.
+- Effective-dated fee.
+- Minimum/maximum fee.
+- Fee discrepancy.
+
+### Refund audit
+- Valid refund.
+- Missing refund.
+- Duplicate refund.
+- Incorrect amount.
+
+### Webhook audit
+- Duplicate delivery.
+- Duplicate business processing.
+- Legitimate event updates.
+
+### Discount audit
+- Valid promotion.
+- Expired promotion.
+- Ineligible customer.
+- Unauthorized stacking.
+- Valid combinable promotions.
+
+### Leakage calculation
+- Correct exposure.
+- Recovery calculation.
+- Currency separation.
+- Double-count prevention.
+- Potential vs confirmed leakage.
+
+### Reporting
+- PDF generation.
+- CSV export.
+- Empty dataset handling.
+- Report consistency.
+
+Run tests after implementation.
+
+Fix failures instead of ignoring them.
+
+Document test results and coverage.
+
+---
+
+## 15. FINANCIAL AND DATA INTEGRITY RULES
+
+These rules are mandatory.
+
+1. Never count failed transactions as successful revenue.
+2. Never treat every duplicate webhook as a financial loss.
+3. Never count a refund twice.
+4. Never count a fee discrepancy and its settlement manifestation as separate losses.
+5. Never compare monetary values across currencies without a documented conversion method.
+6. Never assume that a settlement difference automatically represents recoverable revenue.
+7. Never mark an anomaly as confirmed loss without supporting evidence.
+8. Preserve raw input records.
+9. Maintain audit logs.
+10. Use exact decimal arithmetic for financial calculations.
+11. Respect fee and promotion effective dates.
+12. Maintain a clear distinction between confirmed, suspected, recovered, and false-positive findings.
+
+Build these rules into the implementation and tests.
+
+---
+
+## 16. DOCUMENTATION
+
+Create a comprehensive README.md containing:
+
+1. Project introduction.
+2. Business problem.
+3. Key features.
+4. Technology stack.
+5. System architecture.
+6. Project folder structure.
+7. Prerequisites.
+8. Installation instructions.
+9. PostgreSQL setup.
+10. Environment configuration.
+11. Synthetic dataset generation.
+12. Data ingestion.
+13. SQL execution.
+14. Python execution.
+15. Audit module usage.
+16. Automated reporting.
+17. Scheduler setup.
+18. Power BI setup.
+19. Testing.
+20. Troubleshooting.
+21. Limitations.
+22. Future improvements.
+
+Include copy-paste-ready commands.
+
+Also create:
+
+- `dashboard/dashboard_design.md`
+- `dashboard/powerbi_data_model.md`
+- `dashboard/data_dictionary.md`
+- `dashboard/dax_measures.md`
+
+Explain the purpose of every major module in beginner-friendly language.
+
+---
+
+## 17. IMPLEMENTATION PHASES
+
+Execute the project in the following order.
+
+### Phase 1: Project initialization
+
+- Inspect the existing workspace.
+- Create the folder structure.
+- Create dependencies.
+- Create configuration.
+- Create Docker Compose.
+- Initialize Git-friendly files.
+
+### Phase 2: Database implementation
+
+- Create PostgreSQL schema.
+- Add constraints.
+- Add indexes.
+- Implement database connection.
+- Validate database initialization.
+
+### Phase 3: Synthetic dataset generation
+
+- Build configurable synthetic generator.
+- Generate clean data.
+- Generate anomaly-injected data.
+- Validate dataset consistency.
+- Save CSV files.
+
+### Phase 4: Data ingestion and cleaning
+
+- Implement ingestion.
+- Implement validation.
+- Implement cleaning.
+- Load datasets into PostgreSQL.
+- Generate ingestion reports.
+
+### Phase 5: SQL analytics
+
+- Implement all 15 SQL queries.
+- Execute them against generated data.
+- Validate their outputs.
+
+### Phase 6: Python audit modules
+
+Implement and integrate:
+
+- Transaction reconciliation.
+- Settlement audit.
+- Fee audit.
+- Refund audit.
+- Webhook audit.
+- Discount audit.
+- Anomaly detection.
+- Leakage calculator.
+
+### Phase 7: Automated reporting
+
+- Daily report.
+- Weekly report.
+- Monthly executive report.
+- PDF generation.
+- CSV and Excel exports.
+
+### Phase 8: Power BI preparation
+
+- Create export datasets.
+- Create star-schema documentation.
+- Create DAX measures.
+- Create five dashboard page specifications.
+- Validate export consistency.
+
+### Phase 9: Scheduling
+
+- Implement scheduled jobs.
+- Add logging.
+- Add execution history.
+- Test failure handling.
+
+### Phase 10: Testing and final validation
+
+- Run all tests.
+- Execute the complete pipeline.
+- Fix integration errors.
+- Verify financial calculations.
+- Validate generated reports.
+- Verify Power BI exports.
+
+### Phase 11: Final documentation
+
+- Complete README.
+- Add setup instructions.
+- Document limitations.
+- Provide sample execution results based only on actual execution.
+
+---
+
+## 18. EXECUTION REQUIREMENTS
+
+Follow these development rules.
+
+- Build actual working code, not pseudocode.
+- Do not leave required modules as empty placeholders.
+- Do not create fake execution outputs.
+- Do not claim that tests passed unless you ran them.
+- Do not claim a PBIX file exists unless it was actually generated.
+- Do not hardcode sample financial results.
+- Do not silently ignore exceptions.
+- Do not skip integration testing.
+- Use clean, modular, readable Python.
+- Add type hints and docstrings.
+- Keep functions focused.
+- Make configuration reusable.
+- Use logging instead of excessive print statements.
+- Make the application reproducible.
+- Keep monetary calculations precise.
+- Use parameterized SQL and secure database connections.
+- Keep sensitive configuration outside source control.
+
+If a dependency or service is unavailable, implement the best practical alternative and document the limitation.
+
+If a design decision is unclear, make a sensible documented choice instead of repeatedly asking unnecessary questions.
+
+Before editing files, inspect the existing workspace and preserve useful existing work.
+
+---
+
+## 19. DEFINITION OF DONE
+
+The project is complete only when:
+
+- PostgreSQL schema initializes successfully.
+- Synthetic datasets generate successfully.
+- Clean and anomaly-injected datasets are available.
+- CSV ingestion works.
+- Data validation works.
+- All 15 SQL analytics queries execute.
+- Transaction reconciliation works.
+- Settlement auditing works.
+- Fee auditing works.
+- Refund auditing works.
+- Webhook auditing works.
+- Discount auditing works.
+- Anomaly detection works.
+- Leakage calculation works.
+- Double-count prevention is tested.
+- PDF reports generate from actual data.
+- CSV and Excel exports work where supported.
+- Power BI datasets are export-ready.
+- Five Power BI dashboard specifications are complete.
+- DAX documentation is complete.
+- Scheduler works independently.
+- Automated tests pass.
+- README contains complete setup instructions.
+- The full pipeline executes successfully.
+
+---
+
+## 20. FINAL RESPONSE REQUIRED FROM YOU
+
+After completing the implementation, provide a clear project completion summary.
+
+Include:
+
+1. Project structure created.
+2. Features implemented.
+3. Database tables created.
+4. SQL queries implemented.
+5. Python modules completed.
+6. Synthetic dataset sizes actually generated.
+7. Anomaly categories injected.
+8. Tests executed and their actual results.
+9. Reports generated and their file locations.
+10. Power BI exports and specifications created.
+11. Commands to run the project.
+12. Any incomplete features or environmental limitations.
+
+Also show actual sample findings generated by the pipeline, clearly labeling them as synthetic-data results.
+
+Do not invent test results, metrics, financial losses, or deliverables.
+
+**Start by inspecting the workspace, then implement RevenueGuard phase by phase. Continue until the definition of done is satisfied.**

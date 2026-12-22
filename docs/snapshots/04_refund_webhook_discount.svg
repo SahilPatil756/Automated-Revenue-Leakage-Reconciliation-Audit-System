@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="RevenueGuard Refunds &amp; Promo">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-variant-numeric: tabular-nums; }
+      .sans { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+    </style>
+  </defs>
+  <!-- Background canvas -->
+  <rect width="1280" height="720" fill="#F8FAFC" />
+
+  <!-- Sidebar -->
+  <rect width="208" height="720" fill="#FFFFFF" />
+  <line x1="208" y1="0" x2="208" y2="720" stroke="#E2E8F0" stroke-width="1" />
+  <text x="20" y="34" class="sans" font-size="16" font-weight="700" fill="#0F172A" letter-spacing="-0.3">RevenueGuard</text>
+  <line x1="0" y1="54" x2="208" y2="54" stroke="#F1F5F9" stroke-width="1" />
+  
+      
+      <circle cx="28" cy="80" r="3.2" fill="#CBD5E1" />
+      <text x="40" y="84" font-size="12" font-weight="500" fill="#475569" font-family="system-ui, -apple-system, sans-serif">Executive Overview</text>
+    
+      
+      <circle cx="28" cy="114" r="3.2" fill="#CBD5E1" />
+      <text x="40" y="118" font-size="12" font-weight="500" fill="#475569" font-family="system-ui, -apple-system, sans-serif">Reconciliation</text>
+    
+      
+      <circle cx="28" cy="148" r="3.2" fill="#CBD5E1" />
+      <text x="40" y="152" font-size="12" font-weight="500" fill="#475569" font-family="system-ui, -apple-system, sans-serif">Fee Audit</text>
+    
+      <rect x="12" y="168" width="184" height="28" rx="6" fill="#EFF6FF" />
+      <circle cx="28" cy="182" r="3.2" fill="#1D4ED8" />
+      <text x="40" y="186" font-size="12" font-weight="600" fill="#1D4ED8" font-family="system-ui, -apple-system, sans-serif">Refunds &amp; Promo</text>
+    
+      
+      <circle cx="28" cy="216" r="3.2" fill="#CBD5E1" />
+      <text x="40" y="220" font-size="12" font-weight="500" fill="#475569" font-family="system-ui, -apple-system, sans-serif">Leakage &amp; Cases</text>
+    
+      
+      <circle cx="28" cy="250" r="3.2" fill="#CBD5E1" />
+      <text x="40" y="254" font-size="12" font-weight="500" fill="#475569" font-family="system-ui, -apple-system, sans-serif">Anomaly Lab</text>
+    
+      
+      <circle cx="28" cy="284" r="3.2" fill="#CBD5E1" />
+      <text x="40" y="288" font-size="12" font-weight="500" fill="#475569" font-family="system-ui, -apple-system, sans-serif">Data Ingestion</text>
+    
+      
+      <circle cx="28" cy="318" r="3.2" fill="#CBD5E1" />
+      <text x="40" y="322" font-size="12" font-weight="500" fill="#475569" font-family="system-ui, -apple-system, sans-serif">SQL Studio</text>
+    
+      
+      <circle cx="28" cy="352" r="3.2" fill="#CBD5E1" />
+      <text x="40" y="356" font-size="12" font-weight="500" fill="#475569" font-family="system-ui, -apple-system, sans-serif">Power BI Spec</text>
+    
+      
+      <circle cx="28" cy="386" r="3.2" fill="#CBD5E1" />
+      <text x="40" y="390" font-size="12" font-weight="500" fill="#475569" font-family="system-ui, -apple-system, sans-serif">Reports &amp; Config</text>
+    
+  <line x1="0" y1="664" x2="208" y2="664" stroke="#F1F5F9" stroke-width="1" />
+  <text x="16" y="684" class="sans" font-size="10" fill="#64748B">Analytical audit platform only.</text>
+  <text x="16" y="699" class="sans" font-size="10" fill="#94A3B8">Seed #42 · Exact decimal math</text>
+
+  <!-- Header -->
+  <rect x="208" y="0" width="1072" height="54" fill="#FFFFFF" />
+  <line x1="208" y1="54" x2="1280" y2="54" stroke="#E2E8F0" stroke-width="1" />
+  <text x="236" y="32" class="sans" font-size="13" fill="#94A3B8">RevenueGuard  /</text>
+  <text x="348" y="32" class="sans" font-size="13" font-weight="600" fill="#0F172A">Refunds &amp; Promo</text>
+
+  <rect x="1064" y="13" width="84" height="28" rx="6" fill="#F8FAFC" stroke="#E2E8F0" />
+  <text x="1106" y="31" text-anchor="middle" class="mono" font-size="11" font-weight="500" fill="#0F172A">USD ($)</text>
+
+  <rect x="1158" y="13" width="96" height="28" rx="6" fill="#1D4ED8" />
+  <text x="1206" y="31" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#FFFFFF">Export PDF</text>
+
+  <!-- Main Content -->
+  
+  <text x="236" y="88" class="sans" font-size="20" font-weight="700" fill="#0F172A">Refund, Webhook &amp; Discount Audit</text>
+  <text x="236" y="106" class="sans" font-size="11" fill="#64748B">Separating safe duplicate webhook deliveries from real duplicate business processing, refund errors, and promo stacking (USD)</text>
+
+  
+    <rect x="236" y="122" width="1018" height="92" rx="8" fill="#FFFFFF" stroke="#E2E8F0" />
+    
+      
+      
+      <text x="254" y="146" class="sans" font-size="11" font-weight="500" fill="#64748B">Total Refunds Audited</text>
+      <text x="254" y="174" class="mono" font-size="20" font-weight="600" fill="#B45309">$75.9K</text>
+      <text x="254" y="194" class="sans" font-size="10.5" fill="#64748B">Discrepancy: $2,287.88</text>
+    
+      <line x1="490.5" y1="122" x2="490.5" y2="214" stroke="#E2E8F0" />
+      
+      <text x="508.5" y="146" class="sans" font-size="11" font-weight="500" fill="#64748B">Duplicate Deliveries (Safe)</text>
+      <text x="508.5" y="174" class="mono" font-size="20" font-weight="600" fill="#1D4ED8">84</text>
+      <text x="508.5" y="194" class="sans" font-size="10.5" fill="#64748B">Zero financial loss ($0.00 exposure)</text>
+    
+      <line x1="745" y1="122" x2="745" y2="214" stroke="#E2E8F0" />
+      
+      <text x="763" y="146" class="sans" font-size="11" font-weight="500" fill="#64748B">Duplicate Processing (Loss)</text>
+      <text x="763" y="174" class="mono" font-size="20" font-weight="600" fill="#B91C1C">9</text>
+      <text x="763" y="194" class="sans" font-size="10.5" fill="#64748B">Exposure: $3,129.83</text>
+    
+      <line x1="999.5" y1="122" x2="999.5" y2="214" stroke="#E2E8F0" />
+      
+      <text x="1017.5" y="146" class="sans" font-size="11" font-weight="500" fill="#64748B">Unauthorized Discounts</text>
+      <text x="1017.5" y="174" class="mono" font-size="20" font-weight="600" fill="#B45309">$326.14</text>
+      <text x="1017.5" y="194" class="sans" font-size="10.5" fill="#64748B">13 stacked / expired orders</text>
+    
+  
+
+  <rect x="236" y="232" width="326" height="104" rx="8" fill="#FFFFFF" stroke="#E2E8F0" />
+  <text x="256" y="258" class="sans" font-size="12" font-weight="600" fill="#15803D">1. Legitimate Event Updates</text>
+  <text x="256" y="290" class="mono" font-size="24" font-weight="600" fill="#0F172A">4,070</text>
+  <text x="256" y="314" class="sans" font-size="10.5" fill="#64748B">Distinct lifecycle events per order.</text>
+
+  <rect x="582" y="232" width="326" height="104" rx="8" fill="#FFFFFF" stroke="#E2E8F0" />
+  <text x="602" y="258" class="sans" font-size="12" font-weight="600" fill="#1D4ED8">2. Duplicate Deliveries (No Loss)</text>
+  <text x="602" y="290" class="mono" font-size="24" font-weight="600" fill="#0F172A">84</text>
+  <text x="602" y="314" class="sans" font-size="10.5" fill="#64748B">Same idempotency key safely ignored.</text>
+
+  <rect x="928" y="232" width="326" height="104" rx="8" fill="#FFFFFF" stroke="#E2E8F0" />
+  <text x="948" y="258" class="sans" font-size="12" font-weight="600" fill="#B91C1C">3. Duplicate Business Processing</text>
+  <text x="948" y="290" class="mono" font-size="24" font-weight="600" fill="#B91C1C">9</text>
+  <text x="948" y="314" class="sans" font-size="10.5" fill="#64748B">Distinct processing refs executed twice.</text>
+
+  <rect x="236" y="354" width="1018" height="346" rx="8" fill="#FFFFFF" stroke="#E2E8F0" />
+  <text x="256" y="378" class="sans" font-size="13.5" font-weight="600" fill="#0F172A">Webhook Event Classification Log (Representative Sample)</text>
+  <rect x="236" y="392" width="1018" height="26" fill="#F8FAFC" />
+  <text x="256" y="409" class="sans" font-size="10.5" font-weight="600" fill="#64748B">Event ID</text>
+  <text x="380" y="409" class="sans" font-size="10.5" font-weight="600" fill="#64748B">Transaction ID</text>
+  <text x="514" y="409" class="sans" font-size="10.5" font-weight="600" fill="#64748B">Event Type</text>
+  <text x="684" y="409" class="sans" font-size="10.5" font-weight="600" fill="#64748B">Processing Reference</text>
+  <text x="910" y="409" class="sans" font-size="10.5" font-weight="600" fill="#64748B">Classification</text>
+  <text x="1234" y="409" text-anchor="end" class="sans" font-size="10.5" font-weight="600" fill="#64748B">Financial Impact</text>
+  
+      <line x1="236" y1="422" x2="1254" y2="422" stroke="#F1F5F9" />
+      <text x="256" y="442" class="mono" font-size="11" font-weight="600" fill="#0F172A">EVT-007052</text>
+      <text x="380" y="442" class="mono" font-size="11" fill="#475569">TXN-003450</text>
+      <text x="514" y="442" class="mono" font-size="10.5" fill="#334155">payment.succeeded</text>
+      <text x="684" y="442" class="mono" font-size="10.5" fill="#64748B">PROC-TXN-003450-DUP</text>
+      <text x="910" y="442" class="sans" font-size="10.5" font-weight="600" fill="#B91C1C">DUPLICATE BUSINESS PROCESSING</text>
+      <text x="1234" y="442" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#B91C1C">$399.90</text>
+    
+      <line x1="236" y1="454" x2="1254" y2="454" stroke="#F1F5F9" />
+      <text x="256" y="474" class="mono" font-size="11" font-weight="600" fill="#0F172A">EVT-006100</text>
+      <text x="380" y="474" class="mono" font-size="11" fill="#475569">TXN-002986</text>
+      <text x="514" y="474" class="mono" font-size="10.5" fill="#334155">payment.succeeded</text>
+      <text x="684" y="474" class="mono" font-size="10.5" fill="#64748B">PROC-TXN-002986-DUP</text>
+      <text x="910" y="474" class="sans" font-size="10.5" font-weight="600" fill="#B91C1C">DUPLICATE BUSINESS PROCESSING</text>
+      <text x="1234" y="474" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#B91C1C">$496.73</text>
+    
+      <line x1="236" y1="486" x2="1254" y2="486" stroke="#F1F5F9" />
+      <text x="256" y="506" class="mono" font-size="11" font-weight="600" fill="#0F172A">EVT-007217</text>
+      <text x="380" y="506" class="mono" font-size="11" fill="#475569">TXN-003529</text>
+      <text x="514" y="506" class="mono" font-size="10.5" fill="#334155">payment.succeeded</text>
+      <text x="684" y="506" class="mono" font-size="10.5" fill="#64748B">PROC-TXN-003529-DUP</text>
+      <text x="910" y="506" class="sans" font-size="10.5" font-weight="600" fill="#B91C1C">DUPLICATE BUSINESS PROCESSING</text>
+      <text x="1234" y="506" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#B91C1C">$263.89</text>
+    
+      <line x1="236" y1="518" x2="1254" y2="518" stroke="#F1F5F9" />
+      <text x="256" y="538" class="mono" font-size="11" font-weight="600" fill="#0F172A">EVT-006037</text>
+      <text x="380" y="538" class="mono" font-size="11" fill="#475569">TXN-002956</text>
+      <text x="514" y="538" class="mono" font-size="10.5" fill="#334155">payment.succeeded</text>
+      <text x="684" y="538" class="mono" font-size="10.5" fill="#64748B">PROC-TXN-002956-DUP</text>
+      <text x="910" y="538" class="sans" font-size="10.5" font-weight="600" fill="#B91C1C">DUPLICATE BUSINESS PROCESSING</text>
+      <text x="1234" y="538" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#B91C1C">$523.42</text>
+    
+      <line x1="236" y1="550" x2="1254" y2="550" stroke="#F1F5F9" />
+      <text x="256" y="570" class="mono" font-size="11" font-weight="600" fill="#0F172A">EVT-006086</text>
+      <text x="380" y="570" class="mono" font-size="11" fill="#475569">TXN-002980</text>
+      <text x="514" y="570" class="mono" font-size="10.5" fill="#334155">payment.succeeded</text>
+      <text x="684" y="570" class="mono" font-size="10.5" fill="#64748B">PROC-TXN-002980-2</text>
+      <text x="910" y="570" class="sans" font-size="10.5" font-weight="600" fill="#1D4ED8">DUPLICATE DELIVERY</text>
+      <text x="1234" y="570" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#94A3B8">$0.00</text>
+    
+      <line x1="236" y1="582" x2="1254" y2="582" stroke="#F1F5F9" />
+      <text x="256" y="602" class="mono" font-size="11" font-weight="600" fill="#0F172A">EVT-004549</text>
+      <text x="380" y="602" class="mono" font-size="11" fill="#475569">TXN-002228</text>
+      <text x="514" y="602" class="mono" font-size="10.5" fill="#334155">payment.succeeded</text>
+      <text x="684" y="602" class="mono" font-size="10.5" fill="#64748B">PROC-TXN-002228-2</text>
+      <text x="910" y="602" class="sans" font-size="10.5" font-weight="600" fill="#1D4ED8">DUPLICATE DELIVERY</text>
+      <text x="1234" y="602" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#94A3B8">$0.00</text>
+    
+      <line x1="236" y1="614" x2="1254" y2="614" stroke="#F1F5F9" />
+      <text x="256" y="634" class="mono" font-size="11" font-weight="600" fill="#0F172A">EVT-001587</text>
+      <text x="380" y="634" class="mono" font-size="11" fill="#475569">TXN-000775</text>
+      <text x="514" y="634" class="mono" font-size="10.5" fill="#334155">payment.succeeded</text>
+      <text x="684" y="634" class="mono" font-size="10.5" fill="#64748B">PROC-TXN-000775-2</text>
+      <text x="910" y="634" class="sans" font-size="10.5" font-weight="600" fill="#1D4ED8">DUPLICATE DELIVERY</text>
+      <text x="1234" y="634" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#94A3B8">$0.00</text>
+    
+      <line x1="236" y1="646" x2="1254" y2="646" stroke="#F1F5F9" />
+      <text x="256" y="666" class="mono" font-size="11" font-weight="600" fill="#0F172A">EVT-000483</text>
+      <text x="380" y="666" class="mono" font-size="11" fill="#475569">TXN-000234</text>
+      <text x="514" y="666" class="mono" font-size="10.5" fill="#334155">payment.succeeded</text>
+      <text x="684" y="666" class="mono" font-size="10.5" fill="#64748B">PROC-TXN-000234-2</text>
+      <text x="910" y="666" class="sans" font-size="10.5" font-weight="600" fill="#1D4ED8">DUPLICATE DELIVERY</text>
+      <text x="1234" y="666" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#94A3B8">$0.00</text>
+    
+
+</svg>

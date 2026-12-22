@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="RevenueGuard Reconciliation">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-variant-numeric: tabular-nums; }
+      .sans { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+    </style>
+  </defs>
+  <!-- Background canvas -->
+  <rect width="1280" height="720" fill="#F8FAFC" />
+
+  <!-- Sidebar -->
+  <rect width="208" height="720" fill="#FFFFFF" />
+  <line x1="208" y1="0" x2="208" y2="720" stroke="#E2E8F0" stroke-width="1" />
+  <text x="20" y="34" class="sans" font-size="16" font-weight="700" fill="#0F172A" letter-spacing="-0.3">RevenueGuard</text>
+  <line x1="0" y1="54" x2="208" y2="54" stroke="#F1F5F9" stroke-width="1" />
+  
+      
+      <circle cx="28" cy="80" r="3.2" fill="#CBD5E1" />
+      <text x="40" y="84" font-size="12" font-weight="500" fill="#475569" font-family="system-ui, -apple-system, sans-serif">Executive Overview</text>
+    
+      <rect x="12" y="100" width="184" height="28" rx="6" fill="#EFF6FF" />
+      <circle cx="28" cy="114" r="3.2" fill="#1D4ED8" />
+      <text x="40" y="118" font-size="12" font-weight="600" fill="#1D4ED8" font-family="system-ui, -apple-system, sans-serif">Reconciliation</text>
+    
+      
+      <circle cx="28" cy="148" r="3.2" fill="#CBD5E1" />
+      <text x="40" y="152" font-size="12" font-weight="500" fill="#475569" font-family="system-ui, -apple-system, sans-serif">Fee Audit</text>
+    
+      
+      <circle cx="28" cy="182" r="3.2" fill="#CBD5E1" />
+      <text x="40" y="186" font-size="12" font-weight="500" fill="#475569" font-family="system-ui, -apple-system, sans-serif">Refunds &amp; Promo</text>
+    
+      
+      <circle cx="28" cy="216" r="3.2" fill="#CBD5E1" />
+      <text x="40" y="220" font-size="12" font-weight="500" fill="#475569" font-family="system-ui, -apple-system, sans-serif">Leakage &amp; Cases</text>
+    
+      
+      <circle cx="28" cy="250" r="3.2" fill="#CBD5E1" />
+      <text x="40" y="254" font-size="12" font-weight="500" fill="#475569" font-family="system-ui, -apple-system, sans-serif">Anomaly Lab</text>
+    
+      
+      <circle cx="28" cy="284" r="3.2" fill="#CBD5E1" />
+      <text x="40" y="288" font-size="12" font-weight="500" fill="#475569" font-family="system-ui, -apple-system, sans-serif">Data Ingestion</text>
+    
+      
+      <circle cx="28" cy="318" r="3.2" fill="#CBD5E1" />
+      <text x="40" y="322" font-size="12" font-weight="500" fill="#475569" font-family="system-ui, -apple-system, sans-serif">SQL Studio</text>
+    
+      
+      <circle cx="28" cy="352" r="3.2" fill="#CBD5E1" />
+      <text x="40" y="356" font-size="12" font-weight="500" fill="#475569" font-family="system-ui, -apple-system, sans-serif">Power BI Spec</text>
+    
+      
+      <circle cx="28" cy="386" r="3.2" fill="#CBD5E1" />
+      <text x="40" y="390" font-size="12" font-weight="500" fill="#475569" font-family="system-ui, -apple-system, sans-serif">Reports &amp; Config</text>
+    
+  <line x1="0" y1="664" x2="208" y2="664" stroke="#F1F5F9" stroke-width="1" />
+  <text x="16" y="684" class="sans" font-size="10" fill="#64748B">Analytical audit platform only.</text>
+  <text x="16" y="699" class="sans" font-size="10" fill="#94A3B8">Seed #42 · Exact decimal math</text>
+
+  <!-- Header -->
+  <rect x="208" y="0" width="1072" height="54" fill="#FFFFFF" />
+  <line x1="208" y1="54" x2="1280" y2="54" stroke="#E2E8F0" stroke-width="1" />
+  <text x="236" y="32" class="sans" font-size="13" fill="#94A3B8">RevenueGuard  /</text>
+  <text x="348" y="32" class="sans" font-size="13" font-weight="600" fill="#0F172A">Reconciliation</text>
+
+  <rect x="1064" y="13" width="84" height="28" rx="6" fill="#F8FAFC" stroke="#E2E8F0" />
+  <text x="1106" y="31" text-anchor="middle" class="mono" font-size="11" font-weight="500" fill="#0F172A">USD ($)</text>
+
+  <rect x="1158" y="13" width="96" height="28" rx="6" fill="#1D4ED8" />
+  <text x="1206" y="31" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#FFFFFF">Export PDF</text>
+
+  <!-- Main Content -->
+  
+  <text x="236" y="88" class="sans" font-size="20" font-weight="700" fill="#0F172A">Transaction &amp; Settlement Reconciliation</text>
+  <text x="236" y="106" class="sans" font-size="11" fill="#64748B">Exact ID matching with controlled fallback (never amount alone) and net settlement verification (USD)</text>
+
+  
+    <rect x="236" y="122" width="1018" height="92" rx="8" fill="#FFFFFF" stroke="#E2E8F0" />
+    
+      
+      
+      <text x="254" y="146" class="sans" font-size="11" font-weight="500" fill="#64748B">Match Rate</text>
+      <text x="254" y="174" class="mono" font-size="20" font-weight="600" fill="#15803D">98.19%</text>
+      <text x="254" y="194" class="sans" font-size="10.5" fill="#64748B">2,005 matched records</text>
+    
+      <line x1="490.5" y1="122" x2="490.5" y2="214" stroke="#E2E8F0" />
+      
+      <text x="508.5" y="146" class="sans" font-size="11" font-weight="500" fill="#64748B">Expected Settlement</text>
+      <text x="508.5" y="174" class="mono" font-size="20" font-weight="600" fill="#0F172A">$872.1K</text>
+      <text x="508.5" y="194" class="sans" font-size="10.5" fill="#64748B">Gross - Fees - Refunds - Adj</text>
+    
+      <line x1="745" y1="122" x2="745" y2="214" stroke="#E2E8F0" />
+      
+      <text x="763" y="146" class="sans" font-size="11" font-weight="500" fill="#64748B">Actual Bank Deposit</text>
+      <text x="763" y="174" class="mono" font-size="20" font-weight="600" fill="#1D4ED8">$852.7K</text>
+      <text x="763" y="194" class="sans" font-size="10.5" fill="#64748B">Bank statement total</text>
+    
+      <line x1="999.5" y1="122" x2="999.5" y2="214" stroke="#E2E8F0" />
+      
+      <text x="1017.5" y="146" class="sans" font-size="11" font-weight="500" fill="#64748B">Settlement Difference</text>
+      <text x="1017.5" y="174" class="mono" font-size="20" font-weight="600" fill="#B91C1C">$19.5K</text>
+      <text x="1017.5" y="194" class="sans" font-size="10.5" fill="#64748B">Expected minus Actual</text>
+    
+  
+
+  <rect x="236" y="232" width="1018" height="202" rx="8" fill="#FFFFFF" stroke="#E2E8F0" />
+  <text x="256" y="256" class="sans" font-size="13.5" font-weight="600" fill="#0F172A">Expected vs Actual Settlement by Gateway</text>
+  <rect x="1032" y="244" width="10" height="10" rx="2" fill="#1D4ED8" /><text x="1048" y="253" class="sans" font-size="10.5" fill="#475569">Expected</text>
+  <rect x="1118" y="244" width="10" height="10" rx="2" fill="#0F766E" /><text x="1134" y="253" class="sans" font-size="10.5" fill="#475569">Actual Bank</text>
+  
+      <rect x="360" y="290.17391304347825" width="54" height="107.82608695652175" rx="3" fill="#1D4ED8" />
+      <rect x="424" y="292.0509914184021" width="54" height="105.94900858159794" rx="3" fill="#0F766E" />
+      <text x="387" y="282.17391304347825" text-anchor="middle" class="mono" font-size="10" fill="#1D4ED8">$447.5K</text>
+      <text x="451" y="284.0509914184021" text-anchor="middle" class="mono" font-size="10" fill="#0F766E">$439.7K</text>
+      <text x="419" y="418" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#334155">Stripe</text>
+    
+      <rect x="640" y="333.36277095497206" width="54" height="64.63722904502795" rx="3" fill="#1D4ED8" />
+      <rect x="704" y="334.8411297522115" width="54" height="63.158870247788485" rx="3" fill="#0F766E" />
+      <text x="667" y="325.36277095497206" text-anchor="middle" class="mono" font-size="10" fill="#1D4ED8">$268.2K</text>
+      <text x="731" y="326.8411297522115" text-anchor="middle" class="mono" font-size="10" fill="#0F766E">$262.1K</text>
+      <text x="699" y="418" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#334155">Adyen</text>
+    
+      <rect x="920" y="360.30949398036194" width="54" height="37.69050601963808" rx="3" fill="#1D4ED8" />
+      <rect x="984" y="361.6477720141452" width="54" height="36.35222798585485" rx="3" fill="#0F766E" />
+      <text x="947" y="352.30949398036194" text-anchor="middle" class="mono" font-size="10" fill="#1D4ED8">$156.4K</text>
+      <text x="1011" y="353.6477720141452" text-anchor="middle" class="mono" font-size="10" fill="#0F766E">$150.9K</text>
+      <text x="979" y="418" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#334155">PayU</text>
+    
+
+  <rect x="236" y="452" width="1018" height="248" rx="8" fill="#FFFFFF" stroke="#E2E8F0" />
+  <text x="256" y="476" class="sans" font-size="13.5" font-weight="600" fill="#0F172A">Settlement Batch Exceptions (Sorted by Shortfall)</text>
+  <rect x="236" y="488" width="1018" height="26" fill="#F8FAFC" />
+  <text x="256" y="505" class="sans" font-size="10.5" font-weight="600" fill="#64748B">Settlement ID</text>
+  <text x="380" y="505" class="sans" font-size="10.5" font-weight="600" fill="#64748B">Gateway</text>
+  <text x="486" y="505" class="sans" font-size="10.5" font-weight="600" fill="#64748B">Settled Date</text>
+  <text x="642" y="505" text-anchor="end" class="sans" font-size="10.5" font-weight="600" fill="#64748B">Gross</text>
+  <text x="790" y="505" text-anchor="end" class="sans" font-size="10.5" font-weight="600" fill="#64748B">Expected Net</text>
+  <text x="938" y="505" text-anchor="end" class="sans" font-size="10.5" font-weight="600" fill="#64748B">Actual Bank</text>
+  <text x="1084" y="505" text-anchor="end" class="sans" font-size="10.5" font-weight="600" fill="#64748B">Difference</text>
+  <text x="1234" y="505" text-anchor="end" class="sans" font-size="10.5" font-weight="600" fill="#64748B">Status</text>
+  
+      <line x1="236" y1="518" x2="1254" y2="518" stroke="#F1F5F9" />
+      <text x="256" y="534" class="mono" font-size="11" font-weight="600" fill="#0F172A">STL-00315</text>
+      <text x="380" y="534" class="sans" font-size="11" fill="#334155">Stripe</text>
+      <text x="486" y="534" class="mono" font-size="10.5" fill="#64748B">2026-08-08</text>
+      <text x="642" y="534" text-anchor="end" class="mono" font-size="11" fill="#334155">$8,116.26</text>
+      <text x="790" y="534" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#0F172A">$7,789.94</text>
+      <text x="938" y="534" text-anchor="end" class="mono" font-size="11" fill="#334155">$0.00</text>
+      <text x="1084" y="534" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#B91C1C">$7,789.94</text>
+      <text x="1234" y="534" text-anchor="end" class="sans" font-size="10.5" font-weight="600" fill="#B91C1C">MISSING</text>
+    
+      <line x1="236" y1="543" x2="1254" y2="543" stroke="#F1F5F9" />
+      <text x="256" y="559" class="mono" font-size="11" font-weight="600" fill="#0F172A">STL-00171</text>
+      <text x="380" y="559" class="sans" font-size="11" fill="#334155">PayU</text>
+      <text x="486" y="559" class="mono" font-size="10.5" fill="#64748B">2026-07-30</text>
+      <text x="642" y="559" text-anchor="end" class="mono" font-size="11" fill="#334155">$6,057.36</text>
+      <text x="790" y="559" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#0F172A">$5,459.21</text>
+      <text x="938" y="559" text-anchor="end" class="mono" font-size="11" fill="#334155">$0.00</text>
+      <text x="1084" y="559" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#B91C1C">$5,459.21</text>
+      <text x="1234" y="559" text-anchor="end" class="sans" font-size="10.5" font-weight="600" fill="#B91C1C">MISSING</text>
+    
+      <line x1="236" y1="568" x2="1254" y2="568" stroke="#F1F5F9" />
+      <text x="256" y="584" class="mono" font-size="11" font-weight="600" fill="#0F172A">STL-00191</text>
+      <text x="380" y="584" class="sans" font-size="11" fill="#334155">Adyen</text>
+      <text x="486" y="584" class="mono" font-size="10.5" fill="#64748B">2026-06-06</text>
+      <text x="642" y="584" text-anchor="end" class="mono" font-size="11" fill="#334155">$5,361.91</text>
+      <text x="790" y="584" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#0F172A">$4,884.01</text>
+      <text x="938" y="584" text-anchor="end" class="mono" font-size="11" fill="#334155">$0.00</text>
+      <text x="1084" y="584" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#B91C1C">$4,884.01</text>
+      <text x="1234" y="584" text-anchor="end" class="sans" font-size="10.5" font-weight="600" fill="#B91C1C">MISSING</text>
+    
+      <line x1="236" y1="593" x2="1254" y2="593" stroke="#F1F5F9" />
+      <text x="256" y="609" class="mono" font-size="11" font-weight="600" fill="#0F172A">STL-00066</text>
+      <text x="380" y="609" class="sans" font-size="11" fill="#334155">Adyen</text>
+      <text x="486" y="609" class="mono" font-size="10.5" fill="#64748B">2026-07-12</text>
+      <text x="642" y="609" text-anchor="end" class="mono" font-size="11" fill="#334155">$11,693.63</text>
+      <text x="790" y="609" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#0F172A">$11,251.00</text>
+      <text x="938" y="609" text-anchor="end" class="mono" font-size="11" fill="#334155">$10,540.19</text>
+      <text x="1084" y="609" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#B91C1C">$710.81</text>
+      <text x="1234" y="609" text-anchor="end" class="sans" font-size="10.5" font-weight="600" fill="#B45309">PARTIAL</text>
+    
+      <line x1="236" y1="618" x2="1254" y2="618" stroke="#F1F5F9" />
+      <text x="256" y="634" class="mono" font-size="11" font-weight="600" fill="#0F172A">STL-00133</text>
+      <text x="380" y="634" class="sans" font-size="11" fill="#334155">Adyen</text>
+      <text x="486" y="634" class="mono" font-size="10.5" fill="#64748B">2026-06-18</text>
+      <text x="642" y="634" text-anchor="end" class="mono" font-size="11" fill="#334155">$5,387.43</text>
+      <text x="790" y="634" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#0F172A">$3,661.85</text>
+      <text x="938" y="634" text-anchor="end" class="mono" font-size="11" fill="#334155">$3,357.03</text>
+      <text x="1084" y="634" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#B91C1C">$304.82</text>
+      <text x="1234" y="634" text-anchor="end" class="sans" font-size="10.5" font-weight="600" fill="#B45309">PARTIAL</text>
+    
+      <line x1="236" y1="643" x2="1254" y2="643" stroke="#F1F5F9" />
+      <text x="256" y="659" class="mono" font-size="11" font-weight="600" fill="#0F172A">STL-00102</text>
+      <text x="380" y="659" class="sans" font-size="11" fill="#334155">Adyen</text>
+      <text x="486" y="659" class="mono" font-size="10.5" fill="#64748B">2026-09-13</text>
+      <text x="642" y="659" text-anchor="end" class="mono" font-size="11" fill="#334155">$4,970.46</text>
+      <text x="790" y="659" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#0F172A">$4,807.88</text>
+      <text x="938" y="659" text-anchor="end" class="mono" font-size="11" fill="#334155">$4,572.28</text>
+      <text x="1084" y="659" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#B91C1C">$235.60</text>
+      <text x="1234" y="659" text-anchor="end" class="sans" font-size="10.5" font-weight="600" fill="#B45309">PARTIAL</text>
+    
+      <line x1="236" y1="668" x2="1254" y2="668" stroke="#F1F5F9" />
+      <text x="256" y="684" class="mono" font-size="11" font-weight="600" fill="#0F172A">STL-00242</text>
+      <text x="380" y="684" class="sans" font-size="11" fill="#334155">PayU</text>
+      <text x="486" y="684" class="mono" font-size="10.5" fill="#64748B">2026-10-10</text>
+      <text x="642" y="684" text-anchor="end" class="mono" font-size="11" fill="#334155">$6,098.61</text>
+      <text x="790" y="684" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#0F172A">$4,525.12</text>
+      <text x="938" y="684" text-anchor="end" class="mono" font-size="11" fill="#334155">$4,379.22</text>
+      <text x="1084" y="684" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#B91C1C">$145.90</text>
+      <text x="1234" y="684" text-anchor="end" class="sans" font-size="10.5" font-weight="600" fill="#B45309">PARTIAL</text>
+    
+
+</svg>
